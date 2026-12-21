@@ -1,0 +1,29 @@
+body {
+    height: 100dvh;
+    overflow: hidden;
+}
+
+#titleScreen {
+    background-size: cover;
+    background-position: right center;
+}
+
+#titleLogo {
+    width: 100%;
+}
+
+.gameStart {
+    top: 55%;
+    width: 70%;
+}
+
+.select {
+    top: 50%;
+    width: 70%;
+    gap: 20px; 
+}
+
+
+.title_rule {
+    width: 20%;
+}

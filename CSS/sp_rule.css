@@ -1,0 +1,34 @@
+.closeBtn {
+  position: absolute;
+  top: 0px;
+  right: 8px;
+  width: 5vw;
+  height: 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #E3F2FD;
+  color: #1A103C;
+  border: none;
+  border-radius: 50%;
+  font-size: 5vw;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.ruleNavBtn {
+  width: 5vw;
+  height: 5vw;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #E3F2FD;
+  color: #1A103C;
+  border: none;
+  border-radius: 50%;
+  font-size: 3vw;
+  line-height: 0.5;
+  cursor: pointer;
+}

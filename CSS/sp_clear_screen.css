@@ -1,0 +1,45 @@
+body {
+    height: 100dvh;
+    overflow: hidden;
+}
+
+
+#clearScreen {
+    background-size: cover;
+    background-position: center;
+}
+
+#mofuris {
+    position: absolute;
+    top: 7%;
+    right: max(25%, calc(50% + 5px));
+    width: 30%;
+    pointer-events: none;
+}
+
+#sub {
+    position: absolute;
+    top: 7%;
+    left: max(25%, calc(50% + 5px));
+    width: 30%;
+    pointer-events: none;
+}
+
+#GameClear {
+    position: absolute;
+    top: 35%;
+    width: 70vw;
+    max-width: 100%;
+    pointer-events: none;
+}
+
+.button {
+    top: 50%;
+    width: 60vw;
+    max-width: 400px;
+    gap: 30px; 
+}
+
+.button img {
+    width: 100%;
+}
